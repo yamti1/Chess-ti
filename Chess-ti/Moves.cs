@@ -20,6 +20,5 @@ namespace Chess_ti
         {
             return new List<Position> { };
         }
-
     }
 }
