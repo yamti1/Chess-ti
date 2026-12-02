@@ -28,5 +28,25 @@ namespace Chess_ti
         {
             this.Position = position;
         }
+
+        public struct CanGoToResult
+        {
+            public bool CanGoTo;
+            public bool IsByTaking;
+        }
+
+        public CanGoToResult CanGoTo(Position position, Game game)
+        {
+            var pieceInPosition = game.getPieceInPosition(position);
+            if (pieceInPosition == null)
+            {
+                return new CanGoToResult { CanGoTo = true, IsByTaking = false };
+            }
+            if (pieceInPosition.Side != this.Side)
+            {
+                return new CanGoToResult { CanGoTo = true, IsByTaking = true };
+            }
+            return new CanGoToResult { CanGoTo = false, IsByTaking = false };
+        }
     }
 }

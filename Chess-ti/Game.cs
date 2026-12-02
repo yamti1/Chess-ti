@@ -6,5 +6,9 @@ namespace Chess_ti
 {
     public class Game
     {
+        internal Piece getPieceInPosition(Position next)
+        {
+            throw new NotImplementedException();
+        }
     }
 }

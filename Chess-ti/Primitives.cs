@@ -45,6 +45,18 @@ namespace Chess_ti
             this.Column = column;
         }
 
+        public static Position createIfValid(int row, int column)
+        {
+            try { return new Position(row, column); }
+            catch (InvalidPositionException) { return null; }
+        }
+
+        public static Position createIfValid(string position)
+        {
+            try { return new Position(position); }
+            catch (InvalidPositionException) { return null; }
+        }
+
         public override string ToString()
         {
             char column = (char)(char.GetNumericValue('a') + this.Column);
