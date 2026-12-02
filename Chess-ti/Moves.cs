@@ -35,7 +35,7 @@ namespace Chess_ti
             public InvalidStepException(string message, Exception inner) : base(message, inner) { }
         }
 
-        private class Step
+        public class Step
         {
             public int dRow { get; }
             public int dColumn { get; }
