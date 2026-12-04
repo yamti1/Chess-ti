@@ -24,7 +24,7 @@ namespace Chess_ti
 
         protected abstract List<Position> CalculateMoves(Game game);
 
-        public void MoveTo(Position position)
+        public virtual void MoveTo(Position position)
         {
             this.Position = position;
         }
